@@ -27,7 +27,7 @@ PortLedger 就是来解决这件事的——它自动扫出所有被占用的端
 
 ## 当前版本
 
-**v1.0.0**（2026-11-14）——首个正式版本，包含上面列出的全部功能。
+**v1.0.1**（2026-11-15）——当前版本。首个正式版本为 v1.0.0（2026-11-14），升级内容见仓库 CHANGELOG。
 
 各版本的完整变更记录以仓库里的 [CHANGELOG.md](https://github.com/Kyson-666/port-ledger/blob/main/CHANGELOG.md) 为准。
 
